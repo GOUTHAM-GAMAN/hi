@@ -4,4 +4,7 @@ Design:
 -Book management
 -Member Registration
 -issue/return system
-
+database scheme:
+-books table
+-members table
+-book unavailable
