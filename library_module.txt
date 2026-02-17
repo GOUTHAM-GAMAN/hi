@@ -11,4 +11,6 @@ database scheme:
 overdue fine calculation:
 -5 rupees per day after due date
 -max fine 500 rupees
-
+search optimisation:
+-indexed search by ISBN
+-optamised query for title search
